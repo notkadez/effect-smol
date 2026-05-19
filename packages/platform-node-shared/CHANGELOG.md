@@ -1,5 +1,12 @@
 # @effect/platform-node-shared
 
+## 4.0.0-beta.69
+
+### Patch Changes
+
+- Updated dependencies [[`70ea04a`](https://github.com/Effect-TS/effect-smol/commit/70ea04aa96a2a7859d738d414e1f0e3ed081a27a)]:
+  - effect@4.0.0-beta.69
+
 ## 4.0.0-beta.68
 
 ### Patch Changes

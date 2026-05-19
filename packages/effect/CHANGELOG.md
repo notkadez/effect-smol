@@ -1,5 +1,19 @@
 # effect
 
+## 4.0.0-beta.69
+
+### Patch Changes
+
+- [#2227](https://github.com/Effect-TS/effect-smol/pull/2227) [`70ea04a`](https://github.com/Effect-TS/effect-smol/commit/70ea04aa96a2a7859d738d414e1f0e3ed081a27a) Thanks @avallete! - Add `Flag.withHidden` (and `Param.withHidden`) to hide flags from `--help` output and shell completions while keeping them fully parseable on the command line.
+
+  Useful for experimental, internal, or deprecated flags that should be accepted but not advertised, e.g. `--experimental-foo`, debug toggles, or escape hatches that are not yet committed to the public CLI surface.
+
+  ```ts
+  import { Flag } from "effect/unstable/cli";
+
+  const experimental = Flag.boolean("experimental-foo").pipe(Flag.withHidden);
+  ```
+
 ## 4.0.0-beta.68
 
 ### Patch Changes

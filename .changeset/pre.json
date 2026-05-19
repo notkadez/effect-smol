@@ -42,6 +42,7 @@
     "add-bigdecimal-sumall-multiplyall",
     "add-chunk-schema",
     "add-config-nested",
+    "add-flag-hidden",
     "add-from-string-schemas",
     "add-headers-remove-many",
     "add-indexeddb-kvs-layer",
